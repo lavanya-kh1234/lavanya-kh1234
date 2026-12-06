@@ -16,9 +16,9 @@
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/lavanya-kh1234/cse103-lab-LAB3)
+- [DeveloperPortfolio](https://github.com/lavanya-kh1234/DeveloperPortfolio)
 
-  Git workflows, API interaction and Markdown documentation.
+  CSE103 Capstone Project demonstrating Linux, Bash scripting, Git, REST APIs and professional development skills.
 
 ## Currently Working On
 
@@ -27,3 +27,4 @@
 ## Connect With Me
 
 - [LinkedIn Profile](https://www.linkedin.com/in/lavanya-khandelwal-2279b3430/)
+- [Portfolio Website](https://lavanya-kh1234.github.io/DeveloperPortfolio/)
